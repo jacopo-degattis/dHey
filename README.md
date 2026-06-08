@@ -1,7 +1,13 @@
-# Tauri + Vanilla TS
+# dHey
 
-This template should help get you started developing with Tauri in vanilla HTML, CSS and Typescript.
+## Description
 
-## Recommended IDE Setup
+Interact with spotify DJ directly from your mac with a Spotlight like bar
 
-- [VS Code](https://code.visualstudio.com/) + [Tauri](https://marketplace.visualstudio.com/items?itemName=tauri-apps.tauri-vscode) + [rust-analyzer](https://marketplace.visualstudio.com/items?itemName=rust-lang.rust-analyzer)
+## Note
+
+In order to use this app you must have a spotify `PREMIUM` subscription.
+
+Also note that using this project may go against Spotify `Terms and Conditions`.
+
+This project was made for research and personal purposes only.
